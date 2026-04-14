@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30周年 | 像素化智能全链路体验</title>
+    <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+    
+    <div class="app-container">
+        
+        <!-- 左侧：对话与控制器区域 -->
+        <aside class="chat-panel">
+            <div class="chat-header">
+                <h2>新通 S-Space 数智引擎 / TERMINAL</h2>
+                <div class="status-dot"></div>
+            </div>
+            
+            <div class="chat-history" id="chat-history">
+                <div class="msg system">
+                    [SYSTEM_BOOT] 新通全链路 AI 引擎已上线。<br>
+                    >> 系统已连接 30 年历史录取大数据库<br>
+                    >> 请下发场景指令进行算力推演...
+                </div>
+            </div>
+            
+            <!-- 提词器/主讲人一键控制台 -->
+            <div class="chat-controls">
+                <div class="control-label">-- DEMO SCENARIOS (双轨演示) --</div>
+                
+                <div class="scenario-block">
+                    <div class="scenario-title">SCENE 01: [销售跟进] 识别异常与干预提示</div>
+                    <div class="scenario-actions">
+                        <button class="pixel-btn highlight-btn" onclick="triggerScenario(1)">[🚀 运行演示]</button>
+                    </div>
+                </div>
+
+                <div class="scenario-block">
+                    <div class="scenario-title">SCENE 02: [选校查校] 智能匹配与定校评估</div>
+                    <div class="scenario-actions">
+                        <button class="pixel-btn highlight-btn" onclick="triggerScenario(2)">[🚀 运行演示]</button>
+                    </div>
+                </div>
+
+                <div class="scenario-block">
+                    <div class="scenario-title">SCENE 03: [用户画像] 客户生命周期信息汇总</div>
+                    <div class="scenario-actions">
+                        <button class="pixel-btn highlight-btn" onclick="triggerScenario(3)">[🚀 运行演示]</button>
+                    </div>
+                </div>
+
+                <div class="scenario-block">
+                    <div class="scenario-title">SCENE 04: [文书脑暴] 访谈录音提炼核心框架</div>
+                    <div class="scenario-actions">
+                        <button class="pixel-btn highlight-btn" onclick="triggerScenario(4)">[🚀 运行演示]</button>
+                    </div>
+                </div>
+
+                <div class="scenario-block">
+                    <div class="scenario-title">SCENE 05: [申请递交] 自动提取资料并填写网申</div>
+                    <div class="scenario-actions">
+                        <button class="pixel-btn highlight-btn" onclick="triggerScenario(5)">[🚀 运行演示]</button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- 右侧：挂载 Star-Office-UI 像素级画布 -->
+        <main class="game-panel" style="padding: 0; background-image: none; display: flex;">
+            <iframe id="star-office-frame" src="http://127.0.0.1:19000" style="width: 100%; height: 100%; border: none;"></iframe>
+        </main>
+
+    </div>
+
+    <!-- Data Modal (Replaces old video modal) -->
+    <div id="data-modal" class="data-modal" style="display: none;">
+        <div class="data-container">
+            <div class="data-header">
+                <span id="data-title">S-Space DATA PANEL</span>
+                <button class="close-data-btn" onclick="closeDataModal()">[X] 关闭面板</button>
+            </div>
+            <div id="data-content" class="data-content">
+                <!-- HTML DOM injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
